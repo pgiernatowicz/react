@@ -1,0 +1,1 @@
+$env:PATH="C:\React;C:\React\node_modules\npm\bin;" + $env:PATH
